@@ -1,0 +1,45 @@
+Explicação linha por linha do código refatorado da Prática 2 (pratica2_refatoracao.py):
+
+def double_even_numbers(numbers):
+    """
+    Doubles all even numbers in the given list.
+
+    Args:
+        numbers (list): A list of integers.
+
+    Returns:
+        list: A new list with even numbers doubled.
+    """
+    result = []
+    for number in numbers:
+        if number % 2 == 0:
+            result.append(number * 2)
+    return result
+
+Explicação:
+
+1. def double_even_numbers(numbers): - Define uma função chamada 'double_even_numbers' que recebe um parâmetro 'numbers' (uma lista de números).
+
+2. """ - Início da docstring, que documenta a função.
+
+3. Doubles all even numbers in the given list. - Descrição do que a função faz.
+
+4. Args: - Seção que descreve os argumentos.
+
+5.     numbers (list): A list of integers. - Explica que 'numbers' é uma lista de inteiros.
+
+6. Returns: - Seção que descreve o retorno.
+
+7.     list: A new list with even numbers doubled. - Explica que retorna uma nova lista com os números pares dobrados.
+
+8. """ - Fim da docstring.
+
+9. result = [] - Inicializa uma lista vazia chamada 'result' para armazenar os resultados.
+
+10. for number in numbers: - Inicia um loop que itera sobre cada elemento 'number' na lista 'numbers'.
+
+11.     if number % 2 == 0: - Verifica se 'number' é par (resto da divisão por 2 é 0).
+
+12.         result.append(number * 2) - Se for par, multiplica 'number' por 2 e adiciona à lista 'result'.
+
+13. return result - Retorna a lista 'result' com os números pares dobrados.
